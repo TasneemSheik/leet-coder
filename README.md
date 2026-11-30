@@ -7,12 +7,14 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TasneemSheik/leet-coder/tree/master/0001-two-sum) |
+| [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TasneemSheik/leet-coder/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/TasneemSheik/leet-coder/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/TasneemSheik/leet-coder/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
 ## Math
 |  |
 | ------- |
@@ -78,6 +80,7 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/TasneemSheik/leet-coder/tree/master/0232-implement-queue-using-stacks) |
+| [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
 ## Design
 |  |
 | ------- |
@@ -86,4 +89,8 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/TasneemSheik/leet-coder/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
