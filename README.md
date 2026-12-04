@@ -8,6 +8,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/TasneemSheik/leet-coder/tree/master/0001-two-sum) |
 | [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
+| [1480-running-sum-of-1d-array](https://github.com/TasneemSheik/leet-coder/tree/master/1480-running-sum-of-1d-array) |
 | [1901-find-a-peak-element-ii](https://github.com/TasneemSheik/leet-coder/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
@@ -125,4 +126,8 @@
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/TasneemSheik/leet-coder/tree/master/2243-calculate-digit-sum-of-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/TasneemSheik/leet-coder/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
