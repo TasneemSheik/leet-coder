@@ -8,6 +8,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/TasneemSheik/leet-coder/tree/master/0001-two-sum) |
 | [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
+| [1901-find-a-peak-element-ii](https://github.com/TasneemSheik/leet-coder/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -111,4 +112,12 @@
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/TasneemSheik/leet-coder/tree/master/1971-find-if-path-exists-in-graph) |
+## Binary Search
+|  |
+| ------- |
+| [1901-find-a-peak-element-ii](https://github.com/TasneemSheik/leet-coder/tree/master/1901-find-a-peak-element-ii) |
+## Matrix
+|  |
+| ------- |
+| [1901-find-a-peak-element-ii](https://github.com/TasneemSheik/leet-coder/tree/master/1901-find-a-peak-element-ii) |
 <!---LeetCode Topics End-->
