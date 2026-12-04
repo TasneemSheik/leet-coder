@@ -7,6 +7,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/TasneemSheik/leet-coder/tree/master/0001-two-sum) |
+| [0407-trapping-rain-water-ii](https://github.com/TasneemSheik/leet-coder/tree/master/0407-trapping-rain-water-ii) |
 | [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
 | [1480-running-sum-of-1d-array](https://github.com/TasneemSheik/leet-coder/tree/master/1480-running-sum-of-1d-array) |
 | [1901-find-a-peak-element-ii](https://github.com/TasneemSheik/leet-coder/tree/master/1901-find-a-peak-element-ii) |
@@ -68,6 +69,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/TasneemSheik/leet-coder/tree/master/0023-merge-k-sorted-lists) |
 | [0355-design-twitter](https://github.com/TasneemSheik/leet-coder/tree/master/0355-design-twitter) |
+| [0407-trapping-rain-water-ii](https://github.com/TasneemSheik/leet-coder/tree/master/0407-trapping-rain-water-ii) |
 ## Merge Sort
 |  |
 | ------- |
@@ -109,6 +111,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0407-trapping-rain-water-ii](https://github.com/TasneemSheik/leet-coder/tree/master/0407-trapping-rain-water-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/TasneemSheik/leet-coder/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
@@ -125,6 +128,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0407-trapping-rain-water-ii](https://github.com/TasneemSheik/leet-coder/tree/master/0407-trapping-rain-water-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/TasneemSheik/leet-coder/tree/master/1901-find-a-peak-element-ii) |
 ## Simulation
 |  |
