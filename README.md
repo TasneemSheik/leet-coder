@@ -16,6 +16,7 @@
 | [0001-two-sum](https://github.com/TasneemSheik/leet-coder/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/TasneemSheik/leet-coder/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/TasneemSheik/leet-coder/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0355-design-twitter](https://github.com/TasneemSheik/leet-coder/tree/master/0355-design-twitter) |
 | [0496-next-greater-element-i](https://github.com/TasneemSheik/leet-coder/tree/master/0496-next-greater-element-i) |
 ## Math
 |  |
@@ -42,6 +43,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/TasneemSheik/leet-coder/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/TasneemSheik/leet-coder/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/TasneemSheik/leet-coder/tree/master/0024-swap-nodes-in-pairs) |
+| [0355-design-twitter](https://github.com/TasneemSheik/leet-coder/tree/master/0355-design-twitter) |
 | [0876-middle-of-the-linked-list](https://github.com/TasneemSheik/leet-coder/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
 |  |
@@ -65,6 +67,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/TasneemSheik/leet-coder/tree/master/0023-merge-k-sorted-lists) |
+| [0355-design-twitter](https://github.com/TasneemSheik/leet-coder/tree/master/0355-design-twitter) |
 ## Merge Sort
 |  |
 | ------- |
@@ -90,6 +93,7 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/TasneemSheik/leet-coder/tree/master/0232-implement-queue-using-stacks) |
+| [0355-design-twitter](https://github.com/TasneemSheik/leet-coder/tree/master/0355-design-twitter) |
 ## Queue
 |  |
 | ------- |
