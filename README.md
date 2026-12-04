@@ -28,6 +28,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/TasneemSheik/leet-coder/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/TasneemSheik/leet-coder/tree/master/0022-generate-parentheses) |
 | [1447-simplified-fractions](https://github.com/TasneemSheik/leet-coder/tree/master/1447-simplified-fractions) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/TasneemSheik/leet-coder/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Backtracking
 |  |
 | ------- |
@@ -120,4 +121,8 @@
 |  |
 | ------- |
 | [1901-find-a-peak-element-ii](https://github.com/TasneemSheik/leet-coder/tree/master/1901-find-a-peak-element-ii) |
+## Simulation
+|  |
+| ------- |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/TasneemSheik/leet-coder/tree/master/2243-calculate-digit-sum-of-a-string) |
 <!---LeetCode Topics End-->
